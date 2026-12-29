@@ -1,29 +1,24 @@
-<h1 align="center"><img src="assets/soham.svg" width="460" alt="Soham Kumawat"></h1>
+<h1 align="center"><img src="assets/soham.svg" width="414" alt="Soham Kumawat"></h1>
 
-- 👋 I’m Soham, founder of [VoloWeb](https://voloweb.io/). I build web hosting tools and software you can run on your own server.
-- 🎓 I maintain [VoloWeb Credentials](https://github.com/sohamorbit/voloweb-credentials), a self-hosted platform for issuing certificates and verifying them with a QR code.
-- 🔍 I’m interested in how browsers decide which websites to trust. [VSP](https://github.com/sohamorbit/VSP) is my research proposal on that question.
-- 🛠️ Away from the browser, I write C++ for Arduino and turn sensor readings into sound.
-- 📚 I share hosting and deployment guides on the [VoloWeb blog](https://voloweb.io/blog/).
+I’m Soham, founder of [VoloWeb](https://voloweb.io/). I work on hosting and the tools we use to run our team.
 
-<h2 align="center">Things I know and use 🌱</h2>
+## How we build at VoloWeb
+
+An intern needs to share proof of their internship. Their offer letter has details they might want to keep private. That distinction shaped [VoloWeb Credentials](https://github.com/sohamorbit/voloweb-credentials).
+
+We put a QR code on the certificate so an employer can check its status. The offer letter follows a separate path. The candidate opens a private link and confirms their email before they can read and sign it.
+
+One question we had while testing [v0.4.3](https://github.com/sohamorbit/voloweb-credentials/releases/tag/v0.4.3) was **what happens if setup stops just before the last step?** We interrupted the installer, ran it again and signed in. We tried it on both MariaDB and MySQL.
+
+## Projects
 
 <p align="center">
-  <img src="assets/stack.svg" width="340" alt="PHP, Laravel, MySQL, JavaScript, Node.js and Express">
-  <img src="assets/tools.svg" width="340" alt="Python, C++, Arduino, Tailwind CSS, Git and Linux">
+  <a href="https://github.com/sohamorbit/voloweb-credentials"><img src="assets/credentials.png" width="365" alt="VoloWeb Credentials — preview of the certificate template editor"></a>&nbsp;
+  <a href="https://github.com/sohamorbit/VSP"><img src="assets/vsp.png" width="365" alt="VoloWeb Secure Protocol — contents of the December 2025 research proposal"></a>
 </p>
 
-<h2 align="center">Selected projects</h2>
-
 <p align="center">
-  <a href="https://github.com/sohamorbit/voloweb-credentials"><img src="assets/credentials.svg" width="340" alt="VoloWeb Credentials — self-hosted certificate issuance and QR verification"></a>&nbsp;
-  <a href="https://github.com/sohamorbit/VSP"><img src="assets/vsp.svg" width="340" alt="VoloWeb Secure Protocol — a research proposal about web identity"></a>
-</p>
-
----
-
-<p align="center">
-  <a href="https://github.com/sohamorbit"><img src="assets/github.svg" width="34" alt="GitHub"></a>&emsp;
-  <a href="https://voloweb.io/"><img src="assets/web.svg" width="34" alt="VoloWeb website"></a>&emsp;
-  <a href="https://voloweb.io/blog/"><img src="assets/blog.svg" width="34" alt="VoloWeb blog"></a>
+  <a href="https://github.com/sohamorbit/voloweb-credentials/blob/main/docs/README.md">Credentials handbook</a> &nbsp;·&nbsp;
+  <a href="https://github.com/sohamorbit/VSP/blob/main/TECHNICAL_SPEC.md">Read the VSP proposal</a> &nbsp;·&nbsp;
+  <a href="https://voloweb.io/blog/">VoloWeb blog</a>
 </p>

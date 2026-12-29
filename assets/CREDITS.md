@@ -1,3 +1,3 @@
-The name and card lettering use [Space Grotesk](https://github.com/floriankarsten/space-grotesk) and [Inter](https://rsms.me/inter/), both under the SIL Open Font License. The project cards and name animation were designed for this profile.
+Lettering uses [Space Grotesk](https://github.com/floriankarsten/space-grotesk) and [Inter](https://rsms.me/inter/), both under the SIL Open Font License.
 
-Technology marks come from [Simple Icons](https://simpleicons.org/) under [CC0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md). Each trademark belongs to its respective owner.
+The project previews show the [Community template editor](https://github.com/sohamorbit/voloweb-credentials/blob/main/docs/assets/screens/designer.png) and an excerpt from the [VSP table of contents](https://github.com/sohamorbit/VSP/blob/main/TECHNICAL_SPEC.md).
